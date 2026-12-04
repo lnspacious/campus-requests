@@ -1,0 +1,8 @@
+{
+  "name": "campus-requests", "version": "1.0.0", "private": true,
+  "description": "A Render PaaS student project with managed PostgreSQL",
+  "type": "module",
+  "engines": { "node": ">=22" },
+  "scripts": { "start": "node --env-file-if-exists=.env server.js", "test": "node --test", "check": "node --check server.js && node --check app.js && node --check public/app.js" },
+  "dependencies": { "express": "^5.1.0", "pg": "^8.16.3" }
+}

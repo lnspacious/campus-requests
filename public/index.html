@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Campus Requests</title><link rel="stylesheet" href="/style.css"><script defer src="/app.js"></script></head>
+<body>
+  <header><a class="brand" href="/">C<span>Campus Requests</span></a><span class="tag">STUDENT SERVICES</span></header>
+  <main>
+    <section class="intro"><p class="eyebrow">A BETTER CAMPUS STARTS WITH YOU</p><h1>Small requests.<br>Meaningful change.</h1><p>Something needs attention? Share a campus issue and help make our shared spaces better.</p></section>
+    <div class="workspace">
+      <section class="panel"><div class="section-title"><h2>Submit a request</h2><span class="tag">NEW</span></div><p class="hint">This is a public class demo. Please leave out personal information.</p>
+        <form id="request-form">
+          <label for="title">What needs attention?</label><input id="title" name="title" placeholder="e.g. Projector in Room 204" minlength="3" maxlength="100" required>
+          <div class="fields"><div><label for="category">Category</label><select id="category" name="category"><option>Facilities</option><option>Technology</option><option>Library</option><option>Other</option></select></div><div><label for="urgency">Urgency</label><select id="urgency" name="urgency"><option value="normal">Normal</option><option value="urgent">Urgent</option></select></div></div>
+          <label for="description">Tell us more</label><textarea id="description" name="description" rows="5" minlength="10" maxlength="1000" placeholder="Describe the issue and where to find it…" required></textarea>
+          <p class="hint">Urgent requests automatically receive high priority.</p><button id="submit" type="submit">Submit request</button><p id="form-status" role="status" aria-live="polite"></p>
+        </form>
+      </section>
+      <section class="feed"><div class="section-title"><div><p class="eyebrow">THE COMMUNITY BOARD</p><h2>Latest requests <span id="count"></span></h2></div><button class="secondary" id="refresh" type="button">Refresh</button></div><p class="hint">The 100 most recent submissions across campus.</p><p id="list-status" role="status" aria-live="polite">Loading requests…</p><div id="requests"></div></section>
+    </div>
+  </main><footer>Campus Requests · Platform Technology Final Project</footer>
+</body></html>
